@@ -1,6 +1,6 @@
 {
   "name": "alexa-aftership",
-  "version": "2.11.0",
+  "version": "2.11.1",
   "description": "AfterShip Shipment Tracking for Alexa",
   "license": "MIT",
   "author": "Jeremy Setton",
@@ -15,11 +15,11 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@aftership/tracking-sdk": "^17.0.0",
-    "@aws-sdk/client-dynamodb": "^3.1120.0",
-    "@aws-sdk/client-eventbridge": "^3.1120.0",
-    "@aws-sdk/client-lambda": "^3.1120.0",
-    "@aws-sdk/lib-dynamodb": "^3.1120.0",
+    "@aftership/tracking-sdk": "^17.0.1",
+    "@aws-sdk/client-dynamodb": "^3.1197.0",
+    "@aws-sdk/client-eventbridge": "^3.1197.0",
+    "@aws-sdk/client-lambda": "^3.1197.0",
+    "@aws-sdk/lib-dynamodb": "^3.1197.0",
     "@googlemaps/google-maps-services-js": "^3.4.2",
     "ask-sdk-core": "^2.14.0",
     "ask-sdk-model": "^1.86.0",
